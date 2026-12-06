@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#101317"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ZL SUPERRES 48MP"
+            android:textColor="#E9F0F4"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.08"
+            android:paddingBottom="12dp" />
+        <TextureView
+            android:id="@+id/preview"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:background="#050607" />
+        <TextView
+            android:id="@+id/cameraInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Camera not started"
+            android:textColor="#AAB7C0"
+            android:paddingTop="8dp" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BURST FRAME COUNT"
+            android:textColor="#8ED6C5"
+            android:textStyle="bold"
+            android:paddingTop="18dp" />
+        <RadioGroup
+            android:id="@+id/frameChoices"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <RadioButton android:id="@+id/frames8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="8" android:textColor="#E9F0F4" />
+            <RadioButton android:id="@+id/frames12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="12" android:textColor="#E9F0F4" android:checked="true" />
+            <RadioButton android:id="@+id/frames16" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="16" android:textColor="#E9F0F4" />
+        </RadioGroup>
+        <Switch
+            android:id="@+id/lockExposure"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lock AE / AF / AWB before burst"
+            android:textColor="#E9F0F4"
+            android:checked="true" />
+        <Button
+            android:id="@+id/shutter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CAPTURE BURST + STACK"
+            android:layout_marginTop="16dp" />
+        <ProgressBar
+            android:id="@+id/progress"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:max="100"
+            android:progress="0"
+            android:progressTint="#8ED6C5"
+            android:layout_marginTop="14dp" />
+        <TextView
+            android:id="@+id/status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ready — processing is performed locally."
+            android:textColor="#AAB7C0"
+            android:paddingTop="8dp" />
+        <Button
+            android:id="@+id/viewLast"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="VIEW LAST SUPERRES PHOTO"
+            android:enabled="false"
+            android:layout_marginTop="12dp" />
+    </LinearLayout>
+</ScrollView>
